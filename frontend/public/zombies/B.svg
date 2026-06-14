@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1a2e"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgB)"/>
+  <g stroke="#0b0f17" stroke-width="3">
+    <!-- hood/helmet -->
+    <path d="M64 78 Q120 36 176 78 L176 96 L64 96 Z" fill="#1d4ed8"/>
+    <rect x="74" y="62" width="92" height="92" rx="12" fill="#3b82f6"/>
+    <rect x="60" y="92" width="16" height="30" rx="4" fill="#1d4ed8"/>
+    <rect x="164" y="92" width="16" height="30" rx="4" fill="#1d4ed8"/>
+    <!-- eyes glowing -->
+    <circle cx="100" cy="100" r="13" fill="#0b0f17"/>
+    <circle cx="140" cy="100" r="13" fill="#0b0f17"/>
+    <circle cx="100" cy="100" r="6" fill="#93c5fd"/>
+    <circle cx="140" cy="100" r="6" fill="#93c5fd"/>
+    <!-- stitched mouth -->
+    <path d="M92 130 H148" stroke="#0b0f17" stroke-width="4"/>
+    <path d="M100 124 V136 M114 124 V136 M128 124 V136 M140 124 V136" stroke="#0b0f17" stroke-width="3"/>
+  </g>
+  <text x="120" y="194" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#3b82f6">B</text>
+  <text x="120" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#93c5fd">BRUTE</text>
+</svg>

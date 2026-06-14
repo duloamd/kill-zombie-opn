@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241433"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgA)"/>
+  <circle cx="120" cy="108" r="80" fill="url(#glowA)"/>
+  <g stroke="#0b0f17" stroke-width="3">
+    <!-- horns -->
+    <path d="M70 64 Q58 36 78 30 Q74 52 90 62 Z" fill="#7e22ce"/>
+    <path d="M170 64 Q182 36 162 30 Q166 52 150 62 Z" fill="#7e22ce"/>
+    <rect x="72" y="58" width="96" height="96" rx="14" fill="#a855f7"/>
+    <rect x="58" y="90" width="16" height="32" rx="4" fill="#7e22ce"/>
+    <rect x="166" y="90" width="16" height="32" rx="4" fill="#7e22ce"/>
+    <!-- eyes -->
+    <path d="M88 96 l24 6 l-24 6 Z" fill="#0b0f17"/>
+    <path d="M152 96 l-24 6 l24 6 Z" fill="#0b0f17"/>
+    <circle cx="100" cy="102" r="4" fill="#f0abfc"/>
+    <circle cx="140" cy="102" r="4" fill="#f0abfc"/>
+    <!-- fanged grin -->
+    <path d="M90 126 Q120 150 150 126 Z" fill="#0b0f17" stroke="none"/>
+    <path d="M98 130 l6 12 l6 -12 M130 130 l6 12 l6 -12" fill="#f5d0fe" stroke="none"/>
+  </g>
+  <text x="120" y="196" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#a855f7">A</text>
+  <text x="120" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#e9d5ff">REAPER</text>
+</svg>

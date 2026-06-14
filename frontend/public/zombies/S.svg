@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a06"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+    <radialGradient id="glowS" cx="0.5" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="0.5" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgS)"/>
+  <circle cx="120" cy="104" r="92" fill="url(#glowS)"/>
+  <!-- crown -->
+  <g stroke="#7c2d12" stroke-width="2">
+    <path d="M72 56 L82 30 L100 50 L120 24 L140 50 L158 30 L168 56 Z" fill="url(#goldS)"/>
+    <circle cx="82" cy="32" r="4" fill="#fee2e2"/>
+    <circle cx="120" cy="26" r="5" fill="#fecaca"/>
+    <circle cx="158" cy="32" r="4" fill="#fee2e2"/>
+  </g>
+  <g stroke="#0b0f17" stroke-width="3">
+    <rect x="70" y="58" width="100" height="98" rx="16" fill="url(#goldS)"/>
+    <rect x="56" y="92" width="16" height="34" rx="4" fill="#b45309"/>
+    <rect x="168" y="92" width="16" height="34" rx="4" fill="#b45309"/>
+    <!-- blazing eyes -->
+    <circle cx="100" cy="102" r="14" fill="#0b0f17"/>
+    <circle cx="140" cy="102" r="14" fill="#0b0f17"/>
+    <circle cx="100" cy="102" r="7" fill="#fee2e2"/>
+    <circle cx="140" cy="102" r="7" fill="#fee2e2"/>
+    <circle cx="100" cy="102" r="3" fill="#dc2626"/>
+    <circle cx="140" cy="102" r="3" fill="#dc2626"/>
+    <!-- fanged roar -->
+    <path d="M86 128 Q120 158 154 128 Z" fill="#0b0f17" stroke="none"/>
+    <path d="M94 132 l7 16 l7 -16 M124 132 l7 16 l7 -16 M139 130 l5 12 l5 -12" fill="#fff7ed" stroke="none"/>
+  </g>
+  <text x="120" y="200" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" fill="#f59e0b">S</text>
+  <text x="120" y="222" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#fde68a">ZOMBIE KING</text>
+</svg>

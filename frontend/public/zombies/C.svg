@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f2417"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgC)"/>
+  <g stroke="#0b0f17" stroke-width="3">
+    <rect x="74" y="60" width="92" height="90" rx="12" fill="#22c55e"/>
+    <rect x="62" y="90" width="14" height="28" rx="4" fill="#16a34a"/>
+    <rect x="164" y="90" width="14" height="28" rx="4" fill="#16a34a"/>
+    <!-- torn flesh top -->
+    <path d="M74 70 L88 58 L100 70 L114 56 L128 70 L142 56 L156 70 L166 60" fill="#16a34a" stroke="none"/>
+    <!-- eyes -->
+    <circle cx="100" cy="96" r="12" fill="#0b0f17"/>
+    <circle cx="140" cy="96" r="12" fill="#0b0f17"/>
+    <circle cx="103" cy="93" r="4" fill="#bbf7d0"/>
+    <circle cx="143" cy="93" r="4" fill="#bbf7d0"/>
+    <!-- jagged mouth -->
+    <path d="M88 124 L100 134 L112 124 L124 134 L136 124 L148 134 L152 124" fill="#0b0f17" stroke="none"/>
+    <!-- drool -->
+    <path d="M110 134 V146" stroke="#bbf7d0" stroke-width="3"/>
+  </g>
+  <text x="120" y="192" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#22c55e">C</text>
+  <text x="120" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#4ade80">WALKER</text>
+</svg>

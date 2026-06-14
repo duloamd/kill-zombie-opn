@@ -1,0 +1,24 @@
+{
+  "name": "kill-zombie-contracts",
+  "version": "1.0.0",
+  "description": "Kill Zombie GameFi contracts on OPN Chain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:opn": "hardhat run scripts/deploy.ts --network opn",
+    "deploy:market": "hardhat run scripts/deploy-market.ts --network opn",
+    "node": "hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^22.5.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.1.0"
+  }
+}

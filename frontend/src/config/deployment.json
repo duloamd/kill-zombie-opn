@@ -1,0 +1,21 @@
+{
+  "network": "opn",
+  "chainId": 984,
+  "contracts": {
+    "GBZToken": "0x6124fA1AF578f6095FFe5E90244f902d49B3ceb0",
+    "ZombieNFT": "0x71690a6bD91Bf212C81367Df000a0cc4114024a3",
+    "GachaBox": "0x3AA4AE9d7b68A1773F8e4D61529C152cDE8B82Bc",
+    "Farming": "0xa07cedebBbBfb5Cf3f2e3BdFd2503De68041C5d8",
+    "Presale": "0xD47C705f23F9015c8daCd41C96Fb576de1553489",
+    "SwapTreasury": "0x1F484876f5C01aa84Ade3b15768d4F25B867F9C9",
+    "Marketplace": "0x61b5247724A037927531833fBe9E0A24bf8A08Ba"
+  },
+  "config": {
+    "boxPrice": "10000000000000000",
+    "farmCooldown": 300,
+    "swapRate": "1000000000000000000000",
+    "swapFeeBps": 300,
+    "presaleRate": "10000000000000000000",
+    "marketFeeBps": 250
+  }
+}

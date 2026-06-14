@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2937"/>
+      <stop offset="1" stop-color="#0b0f17"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgD)"/>
+  <g stroke="#0b0f17" stroke-width="3">
+    <!-- head -->
+    <rect x="78" y="64" width="84" height="84" rx="10" fill="#9ca3af"/>
+    <!-- ear stitches -->
+    <rect x="66" y="92" width="14" height="26" rx="4" fill="#7c8593"/>
+    <rect x="160" y="92" width="14" height="26" rx="4" fill="#7c8593"/>
+    <!-- eyes -->
+    <circle cx="102" cy="98" r="11" fill="#0b0f17"/>
+    <circle cx="138" cy="98" r="11" fill="#0b0f17"/>
+    <circle cx="105" cy="95" r="3" fill="#22d3ee"/>
+    <circle cx="141" cy="95" r="3" fill="#22d3ee"/>
+    <!-- stitched mouth -->
+    <path d="M92 126 H148" stroke="#0b0f17" stroke-width="4" fill="none"/>
+    <path d="M100 120 V132 M114 120 V132 M128 120 V132 M142 120 V132" stroke="#0b0f17" stroke-width="3"/>
+    <!-- scar -->
+    <path d="M150 72 L150 92 M144 78 H156 M144 86 H156" stroke="#6b7280" stroke-width="3"/>
+  </g>
+  <text x="120" y="190" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" fill="#9ca3af">D</text>
+  <text x="120" y="214" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#6b7280">COMMON GRUNT</text>
+</svg>
